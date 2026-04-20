@@ -1,0 +1,98 @@
+:root{
+    --primary-color:#AF3800;
+    --Secondary-c0l0r:#4ECDC4;
+    --auxilliary-color:#7FB800;
+    --horizontal-paadding:20px
+
+}
+nav{
+    border-color:var(--primary-color) ;
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    padding-left: var(--horizontal-paadding);
+    padding-right:var(--horizontal-paadding) ;
+background-color: var(--auxilliary-color)
+}
+
+nav>div{
+    display: flex;
+    gap: 20px;
+}
+nav>div>img{
+    height: 80px;
+    width: 80px;
+    object-fit: cover;
+    border-radius: 100%;
+}
+
+nav>div>a{
+    text-decoration: none;
+    font-size: 28px;
+    color: white;
+    
+}
+section>img{
+    width: 200px;
+    height: 200px;
+    border-radius: 100%;
+    display:flex;
+    
+
+
+}
+section>div>h3{
+    border-radius: 100%;
+    justify-content: space-between;
+}
+
+
+
+
+html,body{
+    background-color: aqua;
+    border-radius: 100%;
+}
+
+#card,h2{
+    display: flex;
+    gap: 15px;
+    font-size: 28;
+    background-color: blue;
+    margin:0;
+    padding-bottom:20px;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top:20px;
+}
+#project,div,h3,img{
+    border-radius: 100%;
+    font-size: 28px;
+    
+    
+}
+#project,div,ul{
+    color: deeppink;
+}
+
+
+.project{
+    background-color:chartreuse;
+    width: 50vw;
+    border-radius: 20px;
+}
+
+#card{
+    background-color: #4ECDC4;
+    width: 50vw;
+    border-radius: 20px;
+
+}
+
+#cards{
+    display: flex;
+    gap: 25px;
+    padding-top: 25px;
+}
+
+
